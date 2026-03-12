@@ -1,0 +1,167 @@
+[
+  {
+    "projectName": "Sumadhura Solace",
+    "description": "Sumadhura Solace - Premium residential apartments in Marathahalli, Bengaluru",
+    "reraNumber": "PRM/KA/RERA/1251/446/PR/111225/008330",
+    "imageUrl": "https://newprojects.99acres.com/projects/sumadhura_group/sumadhura_codename_e119/images/hwf8s1a_1771908364_717326841_med.jpg",
+    "location": {
+      "zone": "East",
+      "area": "Marathahalli",
+      "city": "Bengaluru",
+      "latitude": 12.9698,
+      "longitude": 77.75
+    },
+    "unitTypes": [
+      {
+        "unitTypeId": 3,
+        "sizeSqft": 2730,
+        "priceMin": 1.2,
+        "priceMax": 1.6,
+        "priceUnit": "Cr"
+      },
+      {
+        "unitTypeId": 4,
+        "sizeSqft": 2730,
+        "priceMin": 1.8,
+        "priceMax": 2.5,
+        "priceUnit": "Cr"
+      }
+    ],
+    "amenityIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "projectName": "Sumadhura Edition",
+    "description": "Sumadhura Edition - Premium residential apartments in Nallurhalli, Bengaluru",
+    "reraNumber": "registration",
+    "imageUrl": "https://newprojects.99acres.com/projects/sumadhura_group/sumadhura_codename_tea_and_twilight/images/letsbjh_1768981378_701800647_med.jpg",
+    "location": {
+      "zone": "East",
+      "area": "Nallurhalli",
+      "city": "Bengaluru",
+      "latitude": 12.9698,
+      "longitude": 77.75
+    },
+    "unitTypes": [
+      {
+        "unitTypeId": 2,
+        "sizeSqft": 2295,
+        "priceMin": 0.85,
+        "priceMax": 1.1,
+        "priceUnit": "Cr"
+      },
+      {
+        "unitTypeId": 3,
+        "sizeSqft": 2295,
+        "priceMin": 1.2,
+        "priceMax": 1.6,
+        "priceUnit": "Cr"
+      },
+      {
+        "unitTypeId": 4,
+        "sizeSqft": 2295,
+        "priceMin": 1.8,
+        "priceMax": 2.5,
+        "priceUnit": "Cr"
+      }
+    ],
+    "amenityIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "projectName": "KNS Samooha Phase 1",
+    "description": "KNS Samooha Phase 1 - Premium residential apartments in Nelamangala, Bengaluru",
+    "reraNumber": "PRM/KA/RERA/1251/308/PR/220123/001001",
+    "imageUrl": "https://newprojects.99acres.com/media/xop/2026/01/07/10/ajhkolq_1767760254_695450305_med.jpg",
+    "location": {
+      "zone": "East",
+      "area": "Nelamangala",
+      "city": "Bengaluru",
+      "latitude": 12.9698,
+      "longitude": 77.75
+    },
+    "unitTypes": [
+      {
+        "unitTypeId": 2,
+        "sizeSqft": 4573,
+        "priceMin": 0.34,
+        "priceMax": 0.39,
+        "priceUnit": "Cr"
+      },
+      {
+        "unitTypeId": 3,
+        "sizeSqft": 4573,
+        "priceMin": 0.34,
+        "priceMax": 0.39,
+        "priceUnit": "Cr"
+      }
+    ],
+    "amenityIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "projectName": "Vaishno Serene",
+    "description": "Vaishno Serene - Premium residential apartments in Hoodi, Bengaluru",
+    "reraNumber": "PRM/KA/RERA/1251/446/PR/210524/006924",
+    "imageUrl": "https://newprojects.99acres.com/projects/vaishno_builders/vaishno_serene/images/a84s1by_1716986145_495093674_med.jpg",
+    "location": {
+      "zone": "East",
+      "area": "Hoodi",
+      "city": "Bengaluru",
+      "latitude": 12.9698,
+      "longitude": 77.75
+    },
+    "unitTypes": [
+      {
+        "unitTypeId": 3,
+        "sizeSqft": 1702,
+        "priceMin": 1.2,
+        "priceMax": 1.6,
+        "priceUnit": "Cr"
+      }
+    ],
+    "amenityIds": [
+      5,
+      6
+    ]
+  },
+  {
+    "projectName": "KNS Sampada",
+    "description": "KNS Sampada - Premium residential apartments in Kengeri, Bengaluru",
+    "reraNumber": "PRM/KA/RERA/1251/308/PR/220123/001002",
+    "imageUrl": "https://newprojects.99acres.com/projects/kns_infra_plotluxe_llp/kns_sampada/images/vknshnz_1763011013_672047881_med.jpg",
+    "location": {
+      "zone": "East",
+      "area": "Kengeri",
+      "city": "Bengaluru",
+      "latitude": 12.9698,
+      "longitude": 77.75
+    },
+    "unitTypes": [
+      {
+        "unitTypeId": 2,
+        "sizeSqft": 1200,
+        "priceMin": 0.83,
+        "priceMax": 0.95,
+        "priceUnit": "Cr"
+      },
+      {
+        "unitTypeId": 3,
+        "sizeSqft": 1700,
+        "priceMin": 0.83,
+        "priceMax": 0.95,
+        "priceUnit": "Cr"
+      }
+    ],
+    "amenityIds": [
+      5,
+      6
+    ]
+  }
+]

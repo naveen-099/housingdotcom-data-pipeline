@@ -1,0 +1,30 @@
+{
+  "success": [
+    {
+      "property": "Sumadhura Solace",
+      "statusCode": 200,
+      "response": "{\"projectId\":79,\"message\":\"Project created successfully\"}"
+    },
+    {
+      "property": "Sumadhura Edition",
+      "statusCode": 200,
+      "response": "{\"projectId\":80,\"message\":\"Project created successfully\"}"
+    },
+    {
+      "property": "KNS Samooha Phase 1",
+      "statusCode": 200,
+      "response": "{\"projectId\":81,\"message\":\"Project created successfully\"}"
+    },
+    {
+      "property": "Vaishno Serene",
+      "statusCode": 200,
+      "response": "{\"projectId\":82,\"message\":\"Project created successfully\"}"
+    },
+    {
+      "property": "KNS Sampada",
+      "statusCode": 200,
+      "response": "{\"projectId\":83,\"message\":\"Project created successfully\"}"
+    }
+  ],
+  "failed": []
+}

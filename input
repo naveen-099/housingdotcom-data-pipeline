@@ -1,0 +1,273 @@
+console.log(makeObject("a.b.c", "someValue"));
+
+
+// array to object conversion
+const users = [
+  { id: 1, name: "A" },
+  { id: 2, name: "B" }
+];
+
+
+//match the brckets
+console.log(isValid("{([])}")); // true
+
+
+//Check if a String Contains Only Digits
+console.log(containsOnlyDigits("12345"));   // true
+console.log(containsOnlyDigits("123a5"));   // false
+console.log(containsOnlyDigits(""));        // false
+
+
+//check string palindrome or not ignore the cases
+console.log(checkStringPalindrome("madam")); // true
+console.log(checkStringPalindrome("hello")); // false
+
+
+//check string palindrome or not
+console.log(checkStringPalindrome("madam")); // true
+console.log(checkStringPalindrome("hello")); // false
+
+
+//circular array multiplication
+console.log(arrayMultiply([3, 4, 5])); // [20, 15, 12]
+
+
+//Convert a String to a Character Array and Back
+"hello" ====> ['h', 'e', 'l', 'l', 'o']
+
+
+//Count the Number of Words in a String Using Regex
+console.log(countWords("Hello world"));               // 2
+console.log(countWords("  How are   you? "));         // 3
+console.log(countWords(""));                          // 0
+
+
+//count occurence each char
+console.log(countStr("hello world"))
+
+
+//count string occurence
+const fruits = ["apple", "banana", "apple", "orange", "banana"];
+
+
+//deep copy
+const obj  = {
+    name : "Naveen",
+    address:{
+        city: "Bangalore"
+    }
+}
+
+
+//odd or even
+console.log(isOddOrEven(10)); // Even
+console.log(isOddOrEven(7));  // Odd
+
+
+//fibonacci series
+console.log(fibonacciSeries(10))
+//[
+  // 0, 1,  1,  2,  3,
+   //5, 8, 13, 21, 34
+//]
+
+
+//find factorial
+console.log(findFactorial(5))
+
+
+
+// Find the First Non-Repeating Character in a String
+console.log(firstNonRepeatingChar("aabbcdd")); // c
+console.log(firstNonRepeatingChar("aabbcc"));  // null
+console.log(firstNonRepeatingChar("swiss"));   // w
+
+
+//find largest element in array
+const nestedArray = [[3, 4, 58], [709, 8, 9, [10, 11]], [111, 2]];
+console.log("Largest element:", findLargestElement(nestedArray));
+
+
+//Find the Longest Substring Without Repeating Characters
+console.log(longestSubstringWithoutRepeating("abcabcbb")); // 3 ("abc")
+console.log(longestSubstringWithoutRepeating("bbbbb"));    // 1 ("b")
+console.log(longestSubstringWithoutRepeating("pwwkew"));   // 3 ("wke")
+
+
+//find longest word
+console.log(findLongestword("this is a javascript program"))
+
+
+//find max no
+const arr = [10, 5, 67, 3];
+
+	
+//find no of time character count	
+console.log(encodeString("abbcccddddeea")); 
+//1a2b3c4d2e1a
+
+
+//find pairs of multiply
+console.log(findPairs([1,2,3,4,5,6,7,8,9], 10));
+[ [ 4, 6 ], [ 3, 7 ], [ 2, 8 ], [ 1, 9 ] ]
+hint use seen
+
+	
+//find smallest words given sentences
+console.log(findSmallestWord("find smallest words"));
+
+
+//find squared given array
+console.log(same([1,2,3], [1,4,9]));      // true	
+console.log(same([1,2,2], [4,4,1]));      // true
+console.log(same([1,2,3], [1,9]));        // false
+console.log(same([1,2,3], [1,4,16]));     // false
+
+
+
+console.log(findSumOfThird([10, 20, 30, 40, 50, 60, 70, 80, 90])); 
+// Output: 10 + 40 + 70 = 120
+
+
+
+//first letter uppercase
+console.log(capitalizeWords("node js is awesome"));
+
+
+//flatten array
+const array = [[1, 2], [3, 4], [5]];
+
+
+//flatten nested array
+console.log(flatten([1, [2, [3, 4]], 5]));
+
+
+//flatten nested object
+const obj = {
+
+    a : 1,
+    b : {
+        c : 2,
+        d : { e : 3}
+    }
+}
+console.log(flattenObject(obj))
+
+
+
+//longest common prefix
+console.log(longestCommonPrefix(['flower', 'flow', 'flight'])); // Output: "fl"
+
+
+//find maximum consecutive 1's count in array
+console.log(findMaxone([1,1,0,0,1,1,1]))
+//3
+//max_count, current_count (remember c++)
+
+
+
+//merge array and sort
+console.log(mergeArray([1, 3, 5], [2, 4, 6]))
+
+
+//Count the Number of Vowels and Consonants in a String
+console.log(countVowelsAndConsonants("hello"))
+
+
+//check no prime no or not
+console.log(checkPrimeno(19)); // true
+console.log(checkPrimeno(20)); // false
+
+
+//remove duplicates from array
+let array = [1,2,2,3,3,4]
+
+
+//remove punctuation from string
+console.log(removePunctuation("Hello, world! How are you?"));
+//"Hello world How are you"
+
+
+console.log(reverseEvenWords2("Node.js is awesome for learning"));
+// Expected Output: ".sj.edoN is emosewa for gninrael"
+//reversing the string of length is even
+
+
+//reverse string using recurssion
+console.log(reverseString("hello"));
+
+
+//reverse string using spread
+console.log(reverseString("hello"))
+
+
+//reverse string withut using inbuilt funtion
+console.log(reverseString("hello"))
+
+
+//second highest no in array without sort
+console.log(secondHighest([10, 5, 8, 20, 3, 20])); //SMS
+20
+
+
+//unique array with second highest no array with sorting 
+const arr = [10, 5, 8, 20, 3, 20];
+
+
+//shallow copy
+const obj = {
+
+    name:"Naveen",
+    address:{
+        city : "Bangalore"
+    }
+}
+
+
+//sort the users by age
+let sort_data = [
+  {name:"A", age:30},
+  {name:"B", age:20},
+  {name:"C", age:25}
+]
+
+
+//check string anagram or not
+console.log(checkAnagram("hello","olleh"))
+console.log(checkAnagram("hello","ollehk"))
+//what are all the charcaters prenset in str1 same characters should be present this is anagram
+
+
+
+//Swap Case of Each Character in a String
+console.log(swapCase("Hello World!")); // hELLO wORLD!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
